@@ -1,0 +1,6 @@
+/local-evaluation/
+bird_interact*_gt_kg_testcases*.jsonl
+recombined.jsonl
+.env
+.env.local
+/credentials/
